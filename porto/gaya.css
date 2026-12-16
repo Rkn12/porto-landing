@@ -229,6 +229,23 @@ figcaption { margin-top: 12px; font-size: 15px; }
   .belah > .teks { display: flex; flex-direction: column; justify-content: center; }
   .teks, .gambar { padding-inline: clamp(24px, 3.4cqi, 52px); }
 }
+/* Panel Pengalaman: kerja, organisasi, keahlian */
+.organisasi { border-top: 2px solid var(--gelap); }
+@container (min-width: 740px) {
+  .tiga > .keahlian { grid-column: 2; grid-row: 1 / span 2; align-content: start; }
+}
+@container (min-width: 940px) {
+  .tiga { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) minmax(0, .9fr); }
+  .tiga > .keahlian { grid-column: auto; grid-row: auto; }
+  .tiga > .teks { justify-content: flex-start; }
+  .tiga > * { padding-top: clamp(26px, 6.5vh, 100px); }
+  .tiga .judul { font-size: clamp(24px, 2.5cqi, 32px); }
+  .tiga dl { display: block; }
+  .tiga .teks dt { padding: 10px 0 0; }
+  .tiga .teks dd { padding: 0 0 11px; border-top: 0; }
+  .tiga .keahlian li { font-size: clamp(18px, 1.7cqi, 23px); }
+  .organisasi { border-top: 0; border-left: 2px solid var(--kabut); }
+}
 /* Screenshot NesticaMart mengisi sisa tinggi panel saat berjajar */
 [data-arah="datar"] > .panel > .isi > .tumpuk { grid-template-rows: minmax(clamp(220px, 40cqi, 420px), 1fr) auto; align-content: stretch; }
 
