@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Muhammad Rakan Hafidh A.">
+<title>CV Muhammad Rakan Hafidh A.</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<header>
+  <h1>Muhammad Rakan Hafidh A.</h1>
+  <p class="peran">Web Developer</p>
+  <ul class="kontak">
+    <li><a href="mailto:rakanhafid.ag@gmail.com">rakanhafid.ag@gmail.com</a></li>
+    <li><a href="https://github.com/Rkn12">github.com/Rkn12</a></li>
+    <li><a href="https://www.linkedin.com/in/muhammad-rakan-hafidh-63ba3a29a/">linkedin.com/in/muhammad-rakan-hafidh-63ba3a29a</a></li>
+  </ul>
+</header>
+
+<section>
+  <h2>Ringkasan</h2>
+  <p>Mahasiswa Informatika semester 7 di Universitas Diponegoro, fokus di pengembangan web dengan Laravel. Saat PKL di Dinas Lingkungan Hidup dan Kehutanan Provinsi Jawa Tengah, saya mengerjakan modul pelaporan PNBP, mulai dari membaca file Excel rekonsiliasi sampai dashboard dan laporan PDF.</p>
+</section>
+
+<section>
+  <h2>Pengalaman</h2>
+  <article>
+    <div class="baris"><h3>Web Developer, Praktik Kerja Lapangan (PKL)</h3><span>6 Januari – 6 Februari 2026</span></div>
+    <p>Dinas Lingkungan Hidup dan Kehutanan Provinsi Jawa Tengah</p>
+    <ul class="isi">
+      <li>Mengembangkan SISUDAH, aplikasi internal untuk data industri hasil hutan, pelaporan, dan PNBP (Penerimaan Negara Bukan Pajak), dalam tim 3 orang. Saya memegang modul PNBP, login, dan manajemen pengguna.</li>
+      <li>Membuat alur unggah rekonsiliasi triwulan: sistem menolak file Excel yang susunan kolomnya salah, membaca setiap sheet, melewati baris rekap, lalu menyimpan rincian transaksinya ke database.</li>
+      <li>Membuat dashboard admin dengan filter tahun, triwulan, wilayah, dan kesatuan pengelolaan hutan (KPH), lengkap dengan ekspor laporan PDF.</li>
+      <li>Membuat login dengan reCAPTCHA, pembagian akses admin dan pengguna, serta logout otomatis saat sesi tidak aktif.</li>
+      <li>Menyusun 20 kebutuhan fungsional modul PNBP dan 38 skenario uji black-box untuk PNBP, login, dan manajemen pengguna.</li>
+    </ul>
+    <p class="alat">Laravel 12, PHP, MySQL, JavaScript, PhpSpreadsheet, DomPDF, Chart.js</p>
+  </article>
+</section>
+
+<section>
+  <h2>Project</h2>
+  <article>
+    <div class="baris"><h3>Romaji untuk lirik di Spotifast</h3><span>Desember 2026</span></div>
+    <p><a href="https://github.com/Rkn12/spotifast/tree/romanization">github.com/Rkn12/spotifast/tree/romanization</a></p>
+    <ul class="isi">
+      <li>Menambahkan bacaan huruf Latin untuk lirik berhuruf Jepang, Korea, dan aksara lain pada fork pemutar musik open source Spotifast.</li>
+      <li>Menangani perubahan bunyi bahasa Korea dan bacaan khusus angka Jepang, dengan 48 pasangan kata yang diuji otomatis di GitHub Actions sebelum build Windows.</li>
+    </ul>
+    <p class="alat">Rust, GitHub Actions</p>
+  </article>
+  <article>
+    <div class="baris"><h3>NesticaMart, marketplace perabot</h3><span>November – Desember 2025</span></div>
+    <p><a href="https://github.com/Rkn12/NesticaMart">github.com/Rkn12/NesticaMart</a></p>
+    <ul class="isi">
+      <li>Project kuliah dalam tim 4 orang: katalog produk, ulasan, pendaftaran penjual, dan verifikasi penjual oleh admin.</li>
+      <li>Mengerjakan halaman daftar dan login, halaman produk, email pemberitahuan untuk penjual, enam laporan PDF, dan unit test.</li>
+    </ul>
+    <p class="alat">Laravel 12, PHP, MySQL, DomPDF, PHPUnit</p>
+  </article>
+  <article>
+    <div class="baris"><h3>Mini ChatApp, aplikasi chat mobile</h3><span>Desember 2025</span></div>
+    <p><a href="https://github.com/Rkn12/React-miniChatapp">github.com/Rkn12/React-miniChatapp</a></p>
+    <ul class="isi">
+      <li>Project kuliah: pesan real-time lewat Firestore, login Firebase, dan kirim gambar dari galeri.</li>
+      <li>Pesan yang ditulis saat offline disimpan di perangkat, lalu dikirim ulang saat chat dibuka kembali.</li>
+    </ul>
+    <p class="alat">React Native, TypeScript, Firebase</p>
+  </article>
+</section>
+
+<section>
+  <h2>Pendidikan</h2>
+  <div class="baris"><h3>Universitas Diponegoro, S1 Informatika</h3><span>2023 – sekarang</span></div>
+  <div class="baris"><h3>SMA ABBS Surakarta</h3><span>Lulus 2023</span></div>
+</section>
+
+<section>
+  <h2>Keahlian</h2>
+  <dl>
+    <dt>Web</dt><dd>PHP, Laravel, JavaScript, HTML, CSS, Tailwind CSS, MySQL</dd>
+    <dt>Mobile</dt><dd>React Native, TypeScript, Firebase</dd>
+    <dt>Lainnya</dt><dd>Git, GitHub Actions, PHPUnit; dasar Rust, Java, dan Python</dd>
+  </dl>
+</section>
+</body>
+</html>

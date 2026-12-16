@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Rakan Hafidh A.</title>
+<meta name="description" content="Portofolio dan CV Muhammad Rakan Hafidh A., mahasiswa Informatika Universitas Diponegoro. Isinya modul PNBP untuk DLHK Jawa Tengah, romaji Spotifast, NesticaMart, dan Mini ChatApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Muhammad Rakan Hafidh A.">
+<meta property="og:description" content="Mahasiswa Informatika Undip yang senang bikin hal ruwet jadi gampang dibaca.">
+<meta name="theme-color" content="#27374D">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2327374D'/%3E%3Cpath d='M9 25V7h8.5a5.8 5.8 0 0 1 2.2 11.2L24 25h-5l-3.8-6.3H13.4V25zm4.4-10h3.7a2 2 0 0 0 0-4.1h-3.7z' fill='%23DDE6ED'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Space+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;800&family=Noto+Sans+KR:wght@500;800&family=Noto+Sans:wght@500;800&display=swap&text=%D0%9F%D0%B2%D0%B5%D0%B8%D0%BC%D1%80%D1%82%E3%81%86%E3%81%8D%E3%81%99%E3%81%A7%E3%81%AF%E3%81%B8%E3%81%BE%E3%82%82%E4%B8%80%E4%BA%8C%E4%BA%AC%E4%BA%BA%E4%BB%8A%E5%9B%9E%E6%97%A5%E6%9D%B1%E8%A1%8C%EB%85%95%EC%84%B8%EC%95%88%EC%9A%94%ED%95%98">
+<link rel="stylesheet" href="gaya.css">
+<script>
+  // Dijalankan sebelum halaman tampil: tandai JS aktif dan pilih bahasa (?lang=en, atau pilihan terakhir).
+  (function () {
+    var akar = document.documentElement, l = new URLSearchParams(location.search).get('lang');
+    akar.className = 'js';
+    try { l = l || localStorage.getItem('bahasa'); } catch (e) {}
+    if (l === 'en' || l === 'id') akar.lang = l;
+  })();
+</script>
+</head>
+<body>
+<a class="lompat" href="#project"><span class="i">Langsung ke project</span><span class="e" lang="en">Skip to projects</span></a>
+
+<!-- FOTO PROFIL: timpa img/profil.jpg dengan foto kamu, nama filenya jangan diganti. -->
+
+<main class="akordeon luar" id="akordeon">
+
+  <section class="panel w1 buka">
+    <div class="punggung">
+      <button type="button" id="b-profil" aria-expanded="true" aria-controls="profil"><span class="label"><span class="i">Profil</span><span class="e" lang="en">Profile</span></span></button>
+      <button type="button" id="bahasa"><span class="i" lang="en"><span aria-hidden="true">EN</span><span class="sr">English version</span></span><span class="e" lang="id"><span aria-hidden="true">ID</span><span class="sr">Versi Indonesia</span></span></button>
+    </div>
+    <div class="isi" id="profil" role="region" aria-labelledby="b-profil">
+      <div class="profil">
+        <div class="kata">
+          <h1>Muhammad Rakan Hafidh A.</h1>
+          <div class="bawah">
+            <div class="lead">
+              <p class="i">Mahasiswa Informatika Undip. Saya senang bikin hal yang ruwet jadi gampang dibaca, dari file Excel dinas sampai lirik lagu Jepang.</p>
+              <p class="e" lang="en">Informatics student at Diponegoro University. I like turning messy things into something readable, from government spreadsheets to Japanese lyrics.</p>
+            </div>
+            <div class="aksi">
+              <a class="tombol" href="#project"><span class="i">Lihat project</span><span class="e" lang="en">See projects</span></a>
+              <a class="tombol garis i" href="cv/CV-Muhammad-Rakan-Hafidh-ID.pdf" download>Unduh CV (PDF)</a>
+              <a class="tombol garis e" lang="en" href="cv/CV-Muhammad-Rakan-Hafidh-EN.pdf" download>Download CV (PDF)</a>
+            </div>
+          </div>
+        </div>
+        <figure class="potret"><img src="img/profil.jpg" alt="Foto Muhammad Rakan Hafidh A."></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel w2">
+    <h2 class="punggung"><button type="button" id="b-project" aria-expanded="false" aria-controls="project"><span class="label"><span class="i">Project</span><span class="e" lang="en">Projects</span></span><span class="ikon" aria-hidden="true"></span></button></h2>
+    <div class="isi" id="project" role="region" aria-labelledby="b-project">
+      <div class="project">
+        <div class="akordeon dalam" id="daftar-project">
+
+          <section class="panel w3">
+            <h3 class="punggung"><button type="button" id="b-pnbp" aria-expanded="false" aria-controls="pnbp"><span class="label"><span class="i">Modul PNBP</span><span class="e" lang="en">PNBP module</span></span><span class="ikon" aria-hidden="true"></span></button></h3>
+            <div class="isi" id="pnbp" role="region" aria-labelledby="b-pnbp">
+              <div class="belah">
+                <div class="teks">
+                  <h4 class="judul"><span class="i">Dari file Excel jadi dashboard untuk DLHK Jawa Tengah</span><span class="e" lang="en">From Excel files to a dashboard for Central Java's forestry agency</span></h4>
+                  <p class="meta i">PKL, 6 Januari – 6 Februari 2026. Tim 3 orang; saya memegang modul PNBP, login, dan manajemen pengguna.</p>
+                  <p class="meta e" lang="en">Internship, 6 January – 6 February 2026. Team of 3; I owned the PNBP module, login and user management.</p>
+                  <p class="i">Setiap triwulan, kesatuan pengelolaan hutan (KPH) mengunggah rekonsiliasi PNBP (Penerimaan Negara Bukan Pajak) dalam bentuk Excel. Modul ini menolak file yang susunan kolomnya salah, lalu merangkum sisanya jadi dashboard dan laporan PDF.</p>
+                  <p class="e" lang="en">Every quarter, forest management units upload Excel reconciliations of non-tax state revenue (PNBP). The module rejects files with the wrong column layout and turns the rest into a dashboard and PDF reports.</p>
+                  <ul class="i">
+                    <li>Membaca banyak sheet, melewati baris rekap</li>
+                    <li>Dashboard dengan filter dan ekspor PDF</li>
+                    <li>reCAPTCHA, dua peran, logout otomatis</li>
+                    <li>38 skenario uji black-box</li>
+                  </ul>
+                  <ul class="e" lang="en">
+                    <li>Reads every sheet, skips summary rows</li>
+                    <li>Dashboard with filters and PDF export</li>
+                    <li>reCAPTCHA, two roles, automatic logout</li>
+                    <li>38 black-box test scenarios</li>
+                  </ul>
+                  <p class="alat">Laravel 12, PHP, MySQL, JavaScript, PhpSpreadsheet, DomPDF, Chart.js</p>
+                  <p class="catatan i">Aplikasi internal dinas, jadi kode dan datanya tidak saya tampilkan. Angka di gambar hanya contoh.</p>
+                  <p class="catatan e" lang="en">An internal government application, so its code and data are not shown. The figures in the picture are samples.</p>
+                </div>
+                <div class="gambar">
+                  <p class="sr"><span class="i">Ilustrasi: baris file Excel dibaca satu per satu, baris jumlah dan sheet rekap dilewati, lalu hasilnya jadi grafik nilai per jenis kayu.</span><span class="e" lang="en">Illustration: rows of an Excel file are read one by one, the total row and the summary sheet are skipped, and the result becomes a chart of value by wood type.</span></p>
+                  <div class="rekon" aria-hidden="true">
+                    <div class="sheet">
+                      <table>
+                        <tr><th>No</th><th>Jenis HH</th><th>Volume</th><th>Nilai LHP</th></tr>
+                        <tr><td>1</td><td>Jati</td><td>12,4 m³</td><td>18.600.000</td></tr>
+                        <tr><td>2</td><td>Mahoni</td><td>8,1 m³</td><td>6.480.000</td></tr>
+                        <tr><td>3</td><td>Pinus</td><td>20,0 m³</td><td>9.000.000</td></tr>
+                        <tr class="lewat"><td></td><td>Jumlah</td><td>40,5 m³</td><td>34.080.000</td></tr>
+                      </table>
+                      <div class="tab"><span>Wilayah 1</span><span>Wilayah 2</span><s>Rekap</s></div>
+                    </div>
+                    <div class="hasil">
+                      <p>Total nilai LHP</p>
+                      <strong>Rp34.080.000</strong>
+                      <div class="batang"><span>Jati</span><i style="width:100%"></i></div>
+                      <div class="batang"><span>Pinus</span><i style="width:48.4%"></i></div>
+                      <div class="batang"><span>Mahoni</span><i style="width:34.8%"></i></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel w1">
+            <h3 class="punggung"><button type="button" id="b-romaji" aria-expanded="false" aria-controls="romaji"><span class="label"><span class="i">Romaji Spotifast</span><span class="e" lang="en">Spotifast romaji</span></span><span class="ikon" aria-hidden="true"></span></button></h3>
+            <div class="isi" id="romaji" role="region" aria-labelledby="b-romaji">
+              <div class="belah">
+                <div class="teks">
+                  <h4 class="judul"><span class="i">Lirik Jepang dan Korea yang ada cara bacanya</span><span class="e" lang="en">Japanese and Korean lyrics you can read along to</span></h4>
+                  <p class="meta i">Fork project open source, Desember 2026.</p>
+                  <p class="meta e" lang="en">Fork of an open source project, December 2026.</p>
+                  <p class="i">Spotifast adalah pemutar musik desktop buatan Carmine Paolino. Di fork ini saya menambahkan bacaan huruf Latin untuk lirik beraksara Jepang, Korea, dan lainnya.</p>
+                  <p class="e" lang="en">Spotifast is a desktop music player by Carmine Paolino. In this fork I added Latin-letter readings for lyrics in Japanese, Korean and other scripts.</p>
+                  <p class="i">Yang sulit adalah kata yang tidak bisa dieja satu-satu: <span lang="ja">二人</span> bukan ninin, tapi futari. Ada 48 pasangan kata yang diuji otomatis sebelum build Windows.</p>
+                  <p class="e" lang="en">The hard part is words you can't spell one character at a time: <span lang="ja">二人</span> is not ninin but futari. 48 word pairs are tested automatically before each Windows build.</p>
+                  <p class="alat">Rust, GitHub Actions</p>
+                  <p class="tautan">
+                    <a href="https://github.com/Rkn12/spotifast/tree/romanization"><span class="i">Lihat kode di GitHub</span><span class="e" lang="en">View the code on GitHub</span></a>
+                    <a href="https://github.com/crmne/spotifast"><span class="i">Project aslinya</span><span class="e" lang="en">Original project</span></a>
+                  </p>
+                </div>
+                <div class="gambar">
+                  <figure class="pemutar">
+                    <ol id="lirik">
+                      <li class="kini"><span class="latin">annyeonghaseyo</span><span class="asli" lang="ko">안녕하세요</span></li>
+                      <li><span class="latin">kyou wa toukyou e ikimasu</span><span class="asli" lang="ja">今日は東京へ行きます</span></li>
+                      <li><span class="latin">futari de</span><span class="asli" lang="ja">二人で</span></li>
+                      <li><span class="latin">Privet, mir</span><span class="asli" lang="ru">Привет, мир</span></li>
+                      <li><span class="latin">mou ikkai</span><span class="asli" lang="ja">もう一回</span></li>
+                    </ol>
+                    <div class="kendali">
+                      <button id="putar" type="button" aria-pressed="true"><span class="i"><span class="jalan">Jeda</span><span class="henti">Putar</span></span><span class="e" lang="en"><span class="jalan">Pause</span><span class="henti">Play</span></span></button>
+                      <button id="saklar" type="button" aria-pressed="true"><span class="i">Romaji <span class="jalan">nyala</span><span class="henti">mati</span></span><span class="e" lang="en">Romaji <span class="jalan">on</span><span class="henti">off</span></span></button>
+                    </div>
+                    <figcaption><span class="i">Tiruan tampilan lirik di aplikasinya.</span><span class="e" lang="en">A mock-up of the lyrics view in the app.</span></figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel w4">
+            <h3 class="punggung"><button type="button" id="b-nesticamart" aria-expanded="false" aria-controls="nesticamart"><span class="label">NesticaMart</span><span class="ikon" aria-hidden="true"></span></button></h3>
+            <div class="isi" id="nesticamart" role="region" aria-labelledby="b-nesticamart">
+              <div class="tumpuk">
+                <div class="gambar layar"><img src="img/nesticamart.webp" width="1440" height="1059" alt="Halaman katalog NesticaMart: kolom pencarian, foto ruang tamu dengan tulisan Nestica, dan daftar produk"></div>
+                <div class="teks">
+                  <div>
+                    <h4 class="judul"><span class="i">Marketplace perabot rumah dengan verifikasi penjual</span><span class="e" lang="en">A furniture marketplace with verified sellers</span></h4>
+                    <p class="meta i">Project kuliah, November – Desember 2025. Tim 4 orang.</p>
+                    <p class="meta e" lang="en">University project, November – December 2025. Team of 4.</p>
+                  </div>
+                  <div>
+                    <p class="i">Penjual mendaftar dan diverifikasi admin, lalu pengunjung bisa mencari produk dan memberi ulasan tanpa login. Bagian saya: halaman daftar dan login, halaman produk, email untuk penjual, enam laporan PDF, dan unit test.</p>
+                    <p class="e" lang="en">Sellers register and are verified by an admin, and visitors can search products and leave reviews without logging in. My part: registration and login, product pages, seller emails, six PDF reports and unit tests.</p>
+                    <p class="alat">Laravel 12, PHP, MySQL, DomPDF, PHPUnit</p>
+                    <p class="tautan"><a href="https://github.com/Rkn12/NesticaMart"><span class="i">Lihat kode di GitHub</span><span class="e" lang="en">View the code on GitHub</span></a></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel w3">
+            <h3 class="punggung"><button type="button" id="b-chatapp" aria-expanded="false" aria-controls="chatapp"><span class="label">Mini ChatApp</span><span class="ikon" aria-hidden="true"></span></button></h3>
+            <div class="isi" id="chatapp" role="region" aria-labelledby="b-chatapp">
+              <div class="belah">
+                <div class="teks">
+                  <h4 class="judul"><span class="i">Chat yang tetap jalan saat sinyal hilang</span><span class="e" lang="en">A chat app that survives a lost signal</span></h4>
+                  <p class="meta i">Project kuliah, Desember 2025.</p>
+                  <p class="meta e" lang="en">University project, December 2025.</p>
+                  <p class="i">Aplikasi chat mobile dengan pesan real-time lewat Firestore dan kirim gambar dari galeri. Pesan yang ditulis tanpa sinyal disimpan di perangkat, lalu dikirim ulang saat chat dibuka lagi.</p>
+                  <p class="e" lang="en">A mobile chat app with real-time messages through Firestore and images sent from the gallery. Messages written without a signal are kept on the device and sent again when the chat is reopened.</p>
+                  <p class="alat">React Native, TypeScript, Firebase</p>
+                  <p class="tautan"><a href="https://github.com/Rkn12/React-miniChatapp"><span class="i">Lihat kode di GitHub</span><span class="e" lang="en">View the code on GitHub</span></a></p>
+                </div>
+                <div class="gambar">
+                  <div class="obrolan">
+                    <p class="masuk"><span class="i">Jadi kumpul jam berapa?</span><span class="e" lang="en">What time are we meeting?</span></p>
+                    <p class="keluar"><span class="i">Jam 4 di kampus</span><span class="e" lang="en">4 pm on campus</span></p>
+                    <ol>
+                      <li><span class="i">Tidak ada sinyal, pesan disimpan di perangkat</span><span class="e" lang="en">No signal, message kept on the device</span></li>
+                      <li><span class="i">Chat dibuka lagi, pesan terkirim</span><span class="e" lang="en">Chat reopened, message sent</span></li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <div class="tutup" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel w3">
+    <h2 class="punggung"><button type="button" id="b-pengalaman" aria-expanded="false" aria-controls="pengalaman"><span class="label"><span class="i">Pengalaman</span><span class="e" lang="en">Experience</span></span><span class="ikon" aria-hidden="true"></span></button></h2>
+    <div class="isi" id="pengalaman" role="region" aria-labelledby="b-pengalaman">
+      <div class="belah">
+        <div class="teks">
+          <h3 class="judul"><span class="i">Pengalaman dan pendidikan</span><span class="e" lang="en">Experience and education</span></h3>
+          <dl>
+            <dt>Jan – Feb 2026</dt>
+            <dd><strong><span class="i">Web Developer, PKL</span><span class="e" lang="en">Web Developer Intern</span></strong><span class="i">Dinas Lingkungan Hidup dan Kehutanan Provinsi Jawa Tengah</span><span class="e" lang="en">Central Java Environment and Forestry Agency</span></dd>
+            <dt>2023 – <span class="i">sekarang</span><span class="e" lang="en">present</span></dt>
+            <dd><strong><span class="i">S1 Informatika, semester 7</span><span class="e" lang="en">Undergraduate in Informatics, 7th semester</span></strong><span class="i">Universitas Diponegoro</span><span class="e" lang="en">Diponegoro University</span></dd>
+            <dt>2023</dt>
+            <dd><strong><span class="i">Lulus SMA</span><span class="e" lang="en">Senior high school graduate</span></strong>SMA ABBS Surakarta</dd>
+          </dl>
+        </div>
+        <div class="gambar keahlian">
+          <h3 class="judul"><span class="i">Keahlian</span><span class="e" lang="en">Skills</span></h3>
+          <ul>
+            <li>PHP, Laravel, MySQL</li>
+            <li>JavaScript, HTML, CSS, Tailwind CSS</li>
+            <li>React Native, TypeScript, Firebase</li>
+            <li>Git, GitHub Actions, PHPUnit</li>
+            <li><span class="i">Dasar Rust, Java, dan Python</span><span class="e" lang="en">Basic Rust, Java and Python</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel w4">
+    <h2 class="punggung"><button type="button" id="b-kontak" aria-expanded="false" aria-controls="kontak"><span class="label"><span class="i">Kontak</span><span class="e" lang="en">Contact</span></span><span class="ikon" aria-hidden="true"></span></button></h2>
+    <div class="isi" id="kontak" role="region" aria-labelledby="b-kontak">
+      <div class="kontak">
+        <a class="surel" href="mailto:rakanhafid.ag@gmail.com">rakanhafid.ag<wbr>@gmail.com</a>
+        <ul>
+          <li><a href="https://github.com/Rkn12">GitHub<svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://www.linkedin.com/in/muhammad-rakan-hafidh-63ba3a29a/">LinkedIn<svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="https://www.instagram.com/rakannha/">Instagram<svg class="panah" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li class="i"><a href="cv/CV-Muhammad-Rakan-Hafidh-ID.pdf" download>Unduh CV (PDF)<svg class="panah turun" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li class="e" lang="en"><a href="cv/CV-Muhammad-Rakan-Hafidh-EN.pdf" download>Download CV (PDF)<svg class="panah turun" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="tutup" aria-hidden="true"></div>
+</main>
+
+<script>
+{
+  const akar = document.documentElement;
+  const tenang = matchMedia('(prefers-reduced-motion: reduce)');
+  const LENGKUNG = 'cubic-bezier(.32,.72,0,1)';
+  const DURASI = 720;
+  const PROJECT = 1;                  // urutan panel Project di accordion luar
+
+  // Lebar layar minimal supaya accordion bergeser ke samping. Di bawah itu terbuka ke bawah.
+  const DATAR_LUAR = 450;
+  const DATAR_DALAM = 1100;
+
+  const geser = (p) => `translate3d(${p.x}px, ${p.y}px, 0)`;
+  const batal = (e) => e.getAnimations().forEach((a) => a.cancel());
+
+  // Panel ditumpuk seperti lembaran kertas: panel berikutnya menutupi isi panel sebelumnya.
+  // Jadi buka-tutup cukup menggeser lembaran, tanpa mengubah ukuran apa pun.
+  class Akordeon {
+    constructor(wadah, lebarMinimal, { pertamaTetap = false, induk = null } = {}) {
+      this.wadah = wadah;
+      this.induk = induk;
+      this.media = matchMedia(`(min-width: ${lebarMinimal}px)`);
+      this.pertamaTetap = pertamaTetap;   // saat tegak, panel pertama selalu terbuka
+      this.panel = [...wadah.querySelectorAll(':scope > .panel')];
+      this.tombol = this.panel.map((p) => p.querySelector(':scope > .punggung > button[aria-controls]'));
+      this.isi = this.panel.map((p) => p.querySelector(':scope > .isi'));
+      this.tutup = wadah.querySelector(':scope > .tutup');
+      this.lembar = [...this.panel, this.tutup];
+      this.aktif = 0;                     // -1 berarti semua tertutup, hanya mungkin saat tegak
+      this.letak = [];
+      this.tinggi = 0;
+    }
+    get datar() { return this.media.matches; }
+    terbuka(i) { return i === this.aktif || (this.pertamaTetap && i === 0 && !this.datar); }
+    id(i) { return this.isi[i].id; }
+    cari(id) { return this.isi.findIndex((e) => e.id === id); }
+
+    tandai() {
+      if (this.datar && this.aktif < 0) this.aktif = 0;
+      this.wadah.dataset.arah = this.datar ? 'datar' : 'tegak';
+      this.panel.forEach((p, i) => {
+        const t = this.terbuka(i);
+        p.classList.toggle('buka', t);
+        this.tombol[i].setAttribute('aria-expanded', t);
+        this.isi[i].inert = !t;
+      });
+    }
+    tata() {
+      const n = this.panel.length;
+      if (this.datar) {
+        const lebar = this.wadah.getBoundingClientRect().width;
+        const punggung = this.tombol[0].parentElement.getBoundingClientRect().width;
+        this.tinggi = this.panel[this.aktif].offsetHeight;
+        this.letak = this.lembar.map((_, i) => ({ x: i <= this.aktif ? i * punggung : lebar - (n - i) * punggung, y: 0 }));
+      } else {
+        let y = 0;
+        this.letak = this.lembar.map((e, i) => {
+          const p = { x: 0, y };
+          if (i < n) y += this.terbuka(i) ? e.offsetHeight : this.tombol[i].parentElement.offsetHeight;
+          return p;
+        });
+        this.tinggi = y;
+      }
+      this.lembar.forEach((e, i) => { e.style.transform = geser(this.letak[i]); });
+      this.wadah.style.height = this.tinggi + 'px';
+    }
+    // Posisi tiap lembar: accordion luar terhadap layar, accordion dalam terhadap wadahnya.
+    ukur() {
+      const a = this.induk ? this.wadah.getBoundingClientRect() : { left: 0, top: 0 };
+      return this.lembar.map((e) => { const r = e.getBoundingClientRect(); return { x: r.left - a.left, y: r.top - a.top }; });
+    }
+  }
+
+  const luar = new Akordeon(document.getElementById('akordeon'), DATAR_LUAR, { pertamaTetap: true });
+  const dalam = new Akordeon(document.getElementById('daftar-project'), DATAR_DALAM, { induk: luar });
+  const semua = [luar, dalam];
+  let pewaktu = 0;                    // terisi selama panel masih bergerak
+
+  function tataSemua() {
+    akar.style.minHeight = akar.scrollHeight + 'px';   // tahan tinggi halaman saat diukur, supaya posisi gulir tidak hilang
+    semua.forEach((a) => { a.wadah.style.height = ''; });
+    dalam.tata();                     // dari dalam ke luar, karena tinggi luar bergantung pada isinya
+    luar.tata();
+    akar.style.minHeight = '';
+  }
+
+  // Catat posisi lama, pasang posisi akhir, lalu animasikan selisihnya.
+  // Kalau diklik lagi di tengah jalan, gerakannya lanjut dari posisi saat itu.
+  function ubah(aksi, { animasi = true, judul = null } = {}) {
+    const bergerak = animasi && !tenang.matches;
+    const lama = semua.map((a) => a.ukur());
+    const tinggiLama = semua.map((a) => a.wadah.offsetHeight);
+    const dulu = semua.map((a) => a.aktif);
+    semua.forEach((a) => a.lembar.forEach(batal));
+
+    aksi();
+    semua.forEach((a) => a.tandai());
+    tataSemua();
+    aturLirik();
+
+    // Yang dibuka ke bawah: judulnya dibawa ke atas layar. Yang ke samping: kembali ke atas halaman.
+    const batas = Math.max(0, luar.tinggi - innerHeight);
+    const milik = judul && semua.find((a) => a.tombol.includes(judul));
+    const tuju = !judul ? scrollY : milik.datar ? 0 : judul.getBoundingClientRect().top + scrollY;
+    if (bergerak) semua.forEach((a, m) => { a.wadah.style.height = Math.max(tinggiLama[m], a.tinggi) + 'px'; });
+    scrollTo({ top: Math.min(tuju, batas), behavior: 'instant' });
+
+    const id = luar.aktif <= 0 ? '' : luar.aktif === PROJECT && dalam.aktif >= 0 ? dalam.id(dalam.aktif) : luar.id(luar.aktif);
+    try { history.replaceState(null, '', id ? '#' + id : location.pathname + location.search); } catch (e) {}
+
+    clearTimeout(pewaktu);
+    pewaktu = 0;
+    if (!bergerak) return;
+    pewaktu = setTimeout(() => { pewaktu = 0; tataSemua(); }, DURASI + 40);
+
+    const baru = semua.map((a) => a.ukur());
+    let dalamDiam = true;
+    semua.forEach((a, m) => a.lembar.forEach((e, i) => {
+      const dx = lama[m][i].x - baru[m][i].x;
+      const dy = lama[m][i].y - baru[m][i].y;
+      if (Math.abs(dx) + Math.abs(dy) < 0.5) return;
+      if (a === dalam) dalamDiam = false;
+      const p = a.letak[i];
+      e.animate([{ transform: geser({ x: p.x + dx, y: p.y + dy }) }, { transform: geser(p) }], { duration: DURASI, easing: LENGKUNG });
+    }));
+
+    const pindahLuar = luar.aktif !== dulu[0] && luar.aktif >= 0;
+    if (pindahLuar && luar.aktif === PROJECT) { if (dalamDiam) kipas(dalam, 110, 34); }
+    else if (pindahLuar) munculkan(luar.isi[luar.aktif], luar.datar);
+    if (luar.aktif === PROJECT && dalam.aktif >= 0 && (pindahLuar || dalam.aktif !== dulu[1])) munculkan(dalam.isi[dalam.aktif], dalam.datar);
+  }
+
+  function munculkan(isi, datar) {
+    const dari = datar ? 'translateX(28px)' : 'translateY(18px)';
+    [...isi.querySelectorAll('.teks > *, .gambar > :not(.sr, img), .kata > *, .keahlian li, .kontak li, .surel')]
+      .filter((e) => e.offsetParent)
+      .forEach((e, i) => {
+        batal(e);
+        e.animate([{ opacity: 0, transform: dari }, { opacity: 1, transform: 'none' }],
+          { duration: 480, delay: 130 + i * 35, easing: LENGKUNG, fill: 'backwards' });
+      });
+  }
+
+  // Lembaran masuk satu per satu, supaya kelihatan kalau bisa digeser.
+  function kipas(a, tunda, jarak) {
+    a.panel.forEach((e, i) => {
+      const p = a.letak[i];
+      const awal = a.datar ? { x: p.x + jarak * (i + 1), y: p.y } : { x: p.x, y: p.y + jarak * (i + 1) * 0.7 };
+      e.animate([{ transform: geser(awal) }, { transform: geser(p) }], { duration: 860, delay: tunda, easing: LENGKUNG, fill: 'backwards' });
+    });
+  }
+
+  luar.tombol.forEach((b, i) => b.addEventListener('click', () => {
+    if (luar.datar) {
+      const k = i === luar.aktif ? 0 : i;
+      if (k !== luar.aktif) ubah(() => { luar.aktif = k; }, { judul: luar.tombol[k] });
+    } else {
+      const tutup = i === 0 || i === luar.aktif;
+      ubah(() => { luar.aktif = tutup ? -1 : i; }, { judul: tutup ? null : b });
+    }
+  }));
+  dalam.tombol.forEach((b, i) => b.addEventListener('click', () => {
+    const tutup = i === dalam.aktif;
+    if (tutup && dalam.datar) return;
+    ubah(() => { dalam.aktif = tutup ? -1 : i; }, { judul: tutup ? null : b });
+  }));
+
+  // Panah berpindah antarjudul di accordion yang sama.
+  semua.forEach((a) => a.wadah.addEventListener('keydown', (e) => {
+    const i = a.tombol.indexOf(e.target);
+    const n = a.tombol.length;
+    const ke = { ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: n - 1 }[e.key];
+    if (i < 0 || ke === undefined) return;
+    e.preventDefault();
+    a.tombol[(ke + n) % n].focus();
+  }));
+
+  // Buka panel dari alamat, misalnya #kontak atau #nesticamart.
+  function bukaId(id, opsi = {}) {
+    const d = dalam.cari(id), l = d >= 0 ? PROJECT : luar.cari(id);
+    if (l < 0) return false;
+    const judul = d >= 0 ? dalam.tombol[d] : luar.tombol[l];
+    ubah(() => { luar.aktif = l; if (d >= 0) dalam.aktif = d; }, { judul, ...opsi });
+    return judul;
+  }
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    const judul = a && bukaId(a.hash.slice(1));
+    if (!judul) return;
+    e.preventDefault();
+    judul.focus({ preventScroll: true });
+  });
+  addEventListener('hashchange', () => bukaId(location.hash.slice(1)));
+
+  // Lirik hanya berjalan saat panelnya terbuka, tidak dijeda, dan tab sedang dilihat.
+  const daftar = document.getElementById('lirik');
+  const baris = [...daftar.children];
+  const putar = document.getElementById('putar');
+  const saklar = document.getElementById('saklar');
+  let main = !tenang.matches, ke = 0, jam = 0;
+
+  function aturLirik() {
+    const jalan = main && luar.aktif === PROJECT && dalam.aktif === dalam.cari('romaji') && !document.hidden;
+    clearInterval(jam);
+    jam = jalan ? setInterval(() => {
+      baris[ke].classList.remove('kini');
+      ke = (ke + 1) % baris.length;
+      baris[ke].classList.add('kini');
+    }, 2800) : 0;
+    daftar.classList.toggle('jeda', !jalan);
+    putar.setAttribute('aria-pressed', main);
+  }
+  putar.addEventListener('click', () => { main = !main; aturLirik(); });
+  saklar.addEventListener('click', () => {
+    const nyala = saklar.getAttribute('aria-pressed') !== 'true';
+    saklar.setAttribute('aria-pressed', nyala);
+    daftar.classList.toggle('tanpa-romaji', !nyala);
+  });
+  document.addEventListener('visibilitychange', aturLirik);
+
+  document.getElementById('bahasa').addEventListener('click', () => {
+    akar.lang = akar.lang === 'id' ? 'en' : 'id';
+    try { localStorage.setItem('bahasa', akar.lang); } catch (e) {}
+    tataSemua();
+  });
+
+  // Foto profil. File bawaannya (400x301) dianggap masih kosong.
+  // Petunjuknya cuma muncul di komputer sendiri; di halaman yang sudah online, slot kosong disembunyikan.
+  const potret = document.querySelector('.potret');
+  const foto = potret.querySelector('img');
+  const lokal = location.protocol === 'file:' || ['localhost', '127.0.0.1'].includes(location.hostname);
+  const periksaFoto = () => {
+    const ada = foto.naturalWidth > 0 && !(foto.naturalWidth === 400 && foto.naturalHeight === 301);
+    potret.classList.toggle('terisi', ada);
+    potret.parentElement.classList.toggle('tanpa-foto', !ada && !lokal);
+    tataSemua();
+  };
+  foto.addEventListener('load', periksaFoto);
+  foto.addEventListener('error', periksaFoto);
+  if (lokal) {
+    potret.insertAdjacentHTML('beforeend', '<p class="petunjuk"><b>Slot foto profil</b> Timpa file <code>porto/img/profil.jpg</code></p>');
+    foto.src = 'img/profil.jpg?' + Date.now();   // supaya foto baru langsung kebaca
+  } else if (foto.complete) periksaFoto();
+
+  // Siapkan screenshot sejak awal, supaya panelnya tidak tersendat saat pertama dibuka.
+  document.querySelector('.layar img').decode().catch(() => {});
+
+  semua.forEach((a) => a.wadah.classList.add('siap'));
+  const tujuan = location.hash.slice(1);
+  if (bukaId(tujuan, { animasi: false })) {
+    // Tinggi isi berubah setelah font termuat, jadi posisi awalnya dipaskan sekali lagi.
+    const y = scrollY;
+    document.fonts.ready.then(() => { if (location.hash.slice(1) === tujuan && Math.abs(scrollY - y) < 2) bukaId(tujuan, { animasi: false }); });
+  } else {
+    ubah(() => {}, { animasi: false });
+    if (!tenang.matches) {
+      const lebar = innerWidth;
+      luar.panel.slice(1).forEach((e, j) => {
+        const p = luar.letak[j + 1];
+        const awal = luar.datar ? { x: lebar, y: 0 } : { x: 0, y: p.y + 40 + j * 26 };
+        e.animate([{ transform: geser(awal) }, { transform: geser(p) }], { duration: 900, delay: 120 + j * 60, easing: LENGKUNG, fill: 'backwards' });
+      });
+    }
+  }
+
+  semua.forEach((a) => a.media.addEventListener('change', () => ubah(() => {}, { animasi: false })));
+  const pengamat = new ResizeObserver(() => { if (!pewaktu) tataSemua(); });
+  [luar.wadah, ...luar.isi, ...dalam.isi].forEach((e) => pengamat.observe(e));
+}
+</script>
+</body>
+</html>

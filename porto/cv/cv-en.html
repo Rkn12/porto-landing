@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Muhammad Rakan Hafidh A.">
+<title>CV Muhammad Rakan Hafidh A.</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="cv.css">
+</head>
+<body>
+<header>
+  <h1>Muhammad Rakan Hafidh A.</h1>
+  <p class="peran">Web Developer</p>
+  <ul class="kontak">
+    <li><a href="mailto:rakanhafid.ag@gmail.com">rakanhafid.ag@gmail.com</a></li>
+    <li><a href="https://github.com/Rkn12">github.com/Rkn12</a></li>
+    <li><a href="https://www.linkedin.com/in/muhammad-rakan-hafidh-63ba3a29a/">linkedin.com/in/muhammad-rakan-hafidh-63ba3a29a</a></li>
+  </ul>
+</header>
+
+<section>
+  <h2>Summary</h2>
+  <p>Seventh-semester Informatics student at Diponegoro University, focused on web development with Laravel. During an internship at the Central Java Environment and Forestry Agency, I built its non-tax state revenue reporting module, from reading Excel reconciliation files to dashboards and PDF reports.</p>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <article>
+    <div class="baris"><h3>Web Developer Intern</h3><span>6 January – 6 February 2026</span></div>
+    <p>Central Java Environment and Forestry Agency (Dinas Lingkungan Hidup dan Kehutanan)</p>
+    <ul class="isi">
+      <li>Developed SISUDAH, an internal application for forest industry data, reporting and non-tax state revenue (PNBP), in a team of 3. I owned the PNBP module, login and user management.</li>
+      <li>Built the quarterly reconciliation upload: it rejects Excel files with the wrong column layout, reads every sheet, skips summary rows and stores the individual transactions in the database.</li>
+      <li>Built an admin dashboard with filters for year, quarter, region and forest management unit, with PDF export.</li>
+      <li>Built login with reCAPTCHA, separate admin and user access, and automatic logout for idle sessions.</li>
+      <li>Wrote 20 functional requirements for the PNBP module and 38 black-box test scenarios covering PNBP, login and user management.</li>
+    </ul>
+    <p class="alat">Laravel 12, PHP, MySQL, JavaScript, PhpSpreadsheet, DomPDF, Chart.js</p>
+  </article>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <article>
+    <div class="baris"><h3>Romanized lyrics for Spotifast</h3><span>December 2026</span></div>
+    <p><a href="https://github.com/Rkn12/spotifast/tree/romanization">github.com/Rkn12/spotifast/tree/romanization</a></p>
+    <ul class="isi">
+      <li>Added Latin-letter readings for lyrics in Japanese, Korean and other scripts to a fork of the open source music player Spotifast.</li>
+      <li>Handled Korean sound changes and irregular Japanese number readings, with 48 word pairs tested automatically in GitHub Actions before each Windows build.</li>
+    </ul>
+    <p class="alat">Rust, GitHub Actions</p>
+  </article>
+  <article>
+    <div class="baris"><h3>NesticaMart, a furniture marketplace</h3><span>November – December 2025</span></div>
+    <p><a href="https://github.com/Rkn12/NesticaMart">github.com/Rkn12/NesticaMart</a></p>
+    <ul class="isi">
+      <li>University project in a team of 4: product catalogue, reviews, seller registration and seller verification by an admin.</li>
+      <li>Built the registration and login pages, product pages, notification emails for sellers, six PDF reports and unit tests.</li>
+    </ul>
+    <p class="alat">Laravel 12, PHP, MySQL, DomPDF, PHPUnit</p>
+  </article>
+  <article>
+    <div class="baris"><h3>Mini ChatApp, a mobile chat app</h3><span>December 2025</span></div>
+    <p><a href="https://github.com/Rkn12/React-miniChatapp">github.com/Rkn12/React-miniChatapp</a></p>
+    <ul class="isi">
+      <li>University project: real-time messages through Firestore, Firebase login and sending images from the gallery.</li>
+      <li>Messages written offline are kept on the device and sent again when the chat is reopened.</li>
+    </ul>
+    <p class="alat">React Native, TypeScript, Firebase</p>
+  </article>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="baris"><h3>Diponegoro University, undergraduate in Informatics</h3><span>2023 – present</span></div>
+  <div class="baris"><h3>SMA ABBS Surakarta (senior high school)</h3><span>Graduated 2023</span></div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <dl>
+    <dt>Web</dt><dd>PHP, Laravel, JavaScript, HTML, CSS, Tailwind CSS, MySQL</dd>
+    <dt>Mobile</dt><dd>React Native, TypeScript, Firebase</dd>
+    <dt>Other</dt><dd>Git, GitHub Actions, PHPUnit; basic Rust, Java and Python</dd>
+  </dl>
+</section>
+</body>
+</html>

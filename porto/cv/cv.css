@@ -1,0 +1,31 @@
+@page { size: A4; margin: 11mm 15mm; }
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: 180mm;
+  font: 400 9.2pt/1.4 "Zen Kaku Gothic New", "Segoe UI", "Yu Gothic UI", "Malgun Gothic", sans-serif;
+  color: #27374D;
+  background: #fff;
+}
+a { color: inherit; text-decoration: none; }
+h1 { margin: 0; font-size: 22pt; line-height: 1.1; font-weight: 900; letter-spacing: -0.01em; }
+.peran { margin: 2pt 0 5pt; font-size: 11.5pt; font-weight: 500; color: #526D82; }
+.kontak { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 0 14pt; }
+h2 {
+  margin: 9pt 0 4pt; padding-bottom: 2pt;
+  border-bottom: 1pt solid #526D82;
+  font-size: 11.5pt; line-height: 1.2; font-weight: 900; color: #526D82;
+}
+h3 { margin: 0; font-size: 9.8pt; font-weight: 700; }
+p { margin: 0; }
+article { break-inside: avoid; }
+article + article { margin-top: 5pt; }
+.baris { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+.baris span { flex: none; }
+ul.isi { margin: 2pt 0 0; padding-left: 12pt; }
+ul.isi li { padding-left: 1pt; }
+.alat { margin-top: 1.5pt; color: #526D82; }
+dl { margin: 0; display: grid; grid-template-columns: 22mm 1fr; gap: 1.5pt 8pt; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+@media screen { body { padding: 24px 16px; } }
