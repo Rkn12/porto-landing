@@ -8,8 +8,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Muhammad Rakan Hafidh A.">
 <meta property="og:description" content="Mahasiswa Informatika Undip yang senang bikin hal ruwet jadi gampang dibaca.">
-<meta name="theme-color" content="#27374D">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2327374D'/%3E%3Cpath d='M9 25V7h8.5a5.8 5.8 0 0 1 2.2 11.2L24 25h-5l-3.8-6.3H13.4V25zm4.4-10h3.7a2 2 0 0 0 0-4.1h-3.7z' fill='%23DDE6ED'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0A0A0B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23D4002F'/%3E%3Cpath d='M9 25V7h8.5a5.8 5.8 0 0 1 2.2 11.2L24 25h-5l-3.8-6.3H13.4V25zm4.4-10h3.7a2 2 0 0 0 0-4.1h-3.7z' fill='%23F1EFEC'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Space+Grotesk:wght@400..700&display=swap">
@@ -32,15 +32,17 @@
 
 <main class="akordeon luar" id="akordeon">
 
-  <section class="panel w1 buka">
+  <section class="panel hitam buka" data-tinta="malam">
     <div class="punggung">
       <button type="button" id="b-profil" aria-expanded="true" aria-controls="profil"><span class="label"><span class="i">Profil</span><span class="e" lang="en">Profile</span></span></button>
+      <span class="besar" aria-hidden="true">Rakan Hafidh</span>
+      <button type="button" id="gerak" aria-pressed="true"><span class="sr"><span class="i">Animasi latar</span><span class="e" lang="en">Background animation</span></span></button>
       <button type="button" id="bahasa"><span class="i" lang="en"><span aria-hidden="true">EN</span><span class="sr">English version</span></span><span class="e" lang="id"><span aria-hidden="true">ID</span><span class="sr">Versi Indonesia</span></span></button>
     </div>
     <div class="isi" id="profil" role="region" aria-labelledby="b-profil">
       <div class="profil">
         <div class="kata">
-          <h1>Muhammad Rakan Hafidh A.</h1>
+          <h1><span>Muhammad Rakan Hafidh A.</span></h1>
           <div class="bawah">
             <div class="lead">
               <p class="i">Mahasiswa Informatika Undip. Saya senang bikin hal yang ruwet jadi gampang dibaca, dari file Excel dinas sampai lirik lagu Jepang.</p>
@@ -58,13 +60,13 @@
     </div>
   </section>
 
-  <section class="panel w2">
+  <section class="panel merah" data-tinta="malam">
     <h2 class="punggung"><button type="button" id="b-project" aria-expanded="false" aria-controls="project"><span class="label"><span class="i">Project</span><span class="e" lang="en">Projects</span></span><span class="ikon" aria-hidden="true"></span></button></h2>
     <div class="isi" id="project" role="region" aria-labelledby="b-project">
       <div class="project">
         <div class="akordeon dalam" id="daftar-project">
 
-          <section class="panel w3">
+          <section class="panel putih" data-tinta="kertas">
             <h3 class="punggung"><button type="button" id="b-pnbp" aria-expanded="false" aria-controls="pnbp"><span class="label"><span class="i">Modul PNBP</span><span class="e" lang="en">PNBP module</span></span><span class="ikon" aria-hidden="true"></span></button></h3>
             <div class="isi" id="pnbp" role="region" aria-labelledby="b-pnbp">
               <div class="belah">
@@ -116,7 +118,7 @@
             </div>
           </section>
 
-          <section class="panel w1">
+          <section class="panel hitam" data-tinta="malam">
             <h3 class="punggung"><button type="button" id="b-romaji" aria-expanded="false" aria-controls="romaji"><span class="label"><span class="i">Romaji Spotifast</span><span class="e" lang="en">Spotifast romaji</span></span><span class="ikon" aria-hidden="true"></span></button></h3>
             <div class="isi" id="romaji" role="region" aria-labelledby="b-romaji">
               <div class="belah">
@@ -154,7 +156,7 @@
             </div>
           </section>
 
-          <section class="panel w4">
+          <section class="panel krom" data-tinta="krom">
             <h3 class="punggung"><button type="button" id="b-nesticamart" aria-expanded="false" aria-controls="nesticamart"><span class="label">NesticaMart</span><span class="ikon" aria-hidden="true"></span></button></h3>
             <div class="isi" id="nesticamart" role="region" aria-labelledby="b-nesticamart">
               <div class="tumpuk">
@@ -176,7 +178,7 @@
             </div>
           </section>
 
-          <section class="panel w3">
+          <section class="panel merah" data-tinta="merah">
             <h3 class="punggung"><button type="button" id="b-chatapp" aria-expanded="false" aria-controls="chatapp"><span class="label">Mini ChatApp</span><span class="ikon" aria-hidden="true"></span></button></h3>
             <div class="isi" id="chatapp" role="region" aria-labelledby="b-chatapp">
               <div class="belah">
@@ -209,7 +211,7 @@
     </div>
   </section>
 
-  <section class="panel w3">
+  <section class="panel krom" data-tinta="kertas">
     <h2 class="punggung"><button type="button" id="b-pengalaman" aria-expanded="false" aria-controls="pengalaman"><span class="label"><span class="i">Pengalaman</span><span class="e" lang="en">Experience</span></span><span class="ikon" aria-hidden="true"></span></button></h2>
     <div class="isi" id="pengalaman" role="region" aria-labelledby="b-pengalaman">
       <div class="belah tiga">
@@ -253,7 +255,7 @@
     </div>
   </section>
 
-  <section class="panel w4">
+  <section class="panel putih" data-tinta="merah">
     <h2 class="punggung"><button type="button" id="b-kontak" aria-expanded="false" aria-controls="kontak"><span class="label"><span class="i">Kontak</span><span class="e" lang="en">Contact</span></span><span class="ikon" aria-hidden="true"></span></button></h2>
     <div class="isi" id="kontak" role="region" aria-labelledby="b-kontak">
       <div class="kontak">
@@ -265,6 +267,8 @@
           <li class="i"><a href="cv/CV-Muhammad-Rakan-Hafidh-ID.pdf" download>Unduh CV (PDF)<svg class="panah turun" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
           <li class="e" lang="en"><a href="cv/CV-Muhammad-Rakan-Hafidh-EN.pdf" download>Download CV (PDF)<svg class="panah turun" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
         </ul>
+        <!-- QR berisi alamat halaman ini, barkode Code 128 berisi RKN12. Dua-duanya bisa dipindai. -->
+        <div class="stiker" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" width="296" height="296" shape-rendering="crispEdges"><rect width="37" height="37" fill="#F1EFEC"/><path fill="#0A0A0B" d="M4 4h7v1h-7zM12 4h5v1h-5zM19 4h6v1h-6zM26 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h2v1h-2zM16 5h1v1h-1zM18 5h2v1h-2zM22 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM13 6h2v1h-2zM17 6h3v1h-3zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h3v1h-3zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h4v1h-4zM20 7h2v1h-2zM24 7h1v1h-1zM26 7h1v1h-1zM28 7h3v1h-3zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM15 8h3v1h-3zM21 8h3v1h-3zM26 8h1v1h-1zM28 8h3v1h-3zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM14 9h2v1h-2zM18 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h7v1h-7zM12 11h1v1h-1zM14 11h5v1h-5zM21 11h1v1h-1zM23 11h1v1h-1zM4 12h1v1h-1zM6 12h2v1h-2zM9 12h3v1h-3zM13 12h6v1h-6zM20 12h3v1h-3zM26 12h1v1h-1zM29 12h1v1h-1zM31 12h2v1h-2zM5 13h1v1h-1zM8 13h2v1h-2zM11 13h1v1h-1zM14 13h1v1h-1zM19 13h5v1h-5zM25 13h4v1h-4zM32 13h1v1h-1zM4 14h3v1h-3zM10 14h1v1h-1zM13 14h1v1h-1zM15 14h1v1h-1zM18 14h2v1h-2zM25 14h3v1h-3zM30 14h2v1h-2zM4 15h1v1h-1zM7 15h3v1h-3zM13 15h2v1h-2zM17 15h3v1h-3zM22 15h2v1h-2zM25 15h1v1h-1zM27 15h1v1h-1zM32 15h1v1h-1zM4 16h3v1h-3zM8 16h1v1h-1zM10 16h1v1h-1zM21 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM29 16h2v1h-2zM4 17h1v1h-1zM7 17h1v1h-1zM9 17h1v1h-1zM13 17h3v1h-3zM17 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM26 17h1v1h-1zM30 17h3v1h-3zM4 18h3v1h-3zM8 18h1v1h-1zM10 18h2v1h-2zM14 18h2v1h-2zM18 18h1v1h-1zM20 18h1v1h-1zM22 18h2v1h-2zM25 18h1v1h-1zM28 18h1v1h-1zM30 18h3v1h-3zM6 19h1v1h-1zM9 19h1v1h-1zM14 19h1v1h-1zM16 19h2v1h-2zM19 19h1v1h-1zM25 19h2v1h-2zM28 19h1v1h-1zM31 19h1v1h-1zM5 20h6v1h-6zM12 20h5v1h-5zM22 20h4v1h-4zM28 20h2v1h-2zM31 20h1v1h-1zM5 21h2v1h-2zM11 21h1v1h-1zM13 21h2v1h-2zM16 21h2v1h-2zM20 21h1v1h-1zM22 21h1v1h-1zM24 21h1v1h-1zM27 21h1v1h-1zM29 21h3v1h-3zM4 22h1v1h-1zM7 22h6v1h-6zM14 22h1v1h-1zM16 22h1v1h-1zM19 22h1v1h-1zM21 22h2v1h-2zM25 22h3v1h-3zM30 22h1v1h-1zM6 23h1v1h-1zM8 23h1v1h-1zM11 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM19 23h3v1h-3zM23 23h1v1h-1zM25 23h2v1h-2zM28 23h1v1h-1zM30 23h1v1h-1zM5 24h2v1h-2zM10 24h1v1h-1zM14 24h4v1h-4zM21 24h2v1h-2zM24 24h7v1h-7zM12 25h1v1h-1zM14 25h1v1h-1zM17 25h2v1h-2zM20 25h1v1h-1zM24 25h1v1h-1zM28 25h5v1h-5zM4 26h7v1h-7zM12 26h6v1h-6zM20 26h1v1h-1zM23 26h2v1h-2zM26 26h1v1h-1zM28 26h2v1h-2zM31 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM16 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h2v1h-2zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h3v1h-3zM10 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM18 28h2v1h-2zM21 28h2v1h-2zM24 28h5v1h-5zM30 28h2v1h-2zM4 29h1v1h-1zM6 29h3v1h-3zM10 29h1v1h-1zM12 29h1v1h-1zM14 29h1v1h-1zM16 29h5v1h-5zM25 29h1v1h-1zM27 29h3v1h-3zM32 29h1v1h-1zM4 30h1v1h-1zM6 30h3v1h-3zM10 30h1v1h-1zM12 30h1v1h-1zM14 30h1v1h-1zM17 30h2v1h-2zM20 30h3v1h-3zM24 30h1v1h-1zM27 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h2v1h-2zM16 31h1v1h-1zM18 31h3v1h-3zM22 31h1v1h-1zM24 31h2v1h-2zM28 31h2v1h-2zM31 31h1v1h-1zM4 32h7v1h-7zM12 32h1v1h-1zM14 32h2v1h-2zM18 32h1v1h-1zM22 32h4v1h-4zM27 32h1v1h-1zM29 32h1v1h-1zM31 32h1v1h-1z"/></svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 40" width="1100" height="400" shape-rendering="crispEdges"><path fill="currentColor" d="M10 0h2v40h-2zM13 0h1v40h-1zM16 0h1v40h-1zM21 0h2v40h-2zM26 0h1v40h-1zM28 0h3v40h-3zM32 0h1v40h-1zM34 0h2v40h-2zM39 0h3v40h-3zM43 0h1v40h-1zM45 0h3v40h-3zM51 0h2v40h-2zM54 0h1v40h-1zM57 0h3v40h-3zM62 0h2v40h-2zM65 0h2v40h-2zM69 0h3v40h-3zM74 0h1v40h-1zM76 0h2v40h-2zM79 0h3v40h-3zM84 0h1v40h-1zM87 0h2v40h-2zM92 0h3v40h-3zM96 0h1v40h-1zM98 0h2v40h-2z"/></svg></div>
       </div>
     </div>
   </section>
@@ -272,6 +276,8 @@
   <div class="tutup" aria-hidden="true"></div>
 </main>
 
+<script src="latar.js"></script>
+<script src="samurai.js"></script>
 <script>
 {
   const akar = document.documentElement;
@@ -287,7 +293,8 @@
   const geser = (p) => `translate3d(${p.x}px, ${p.y}px, 0)`;
   const batal = (e) => e.getAnimations().forEach((a) => a.cancel());
 
-  // Panel ditumpuk seperti lembaran kertas: panel berikutnya menutupi isi panel sebelumnya.
+  // Panel ditumpuk seperti map arsip. Berjajar: map kiri di atas, yang kelihatan dari map di belakangnya
+  // cuma tepi kanannya dan tab yang nongol. Tegak: map bawah menutupi map di atasnya.
   // Jadi buka-tutup cukup menggeser lembaran, tanpa mengubah ukuran apa pun.
   class Akordeon {
     constructor(wadah, lebarMinimal, { pertamaTetap = false, induk = null } = {}) {
@@ -304,6 +311,7 @@
       this.letak = [];
       this.tinggi = 0;
     }
+    ukuran(nama) { return parseFloat(getComputedStyle(this.wadah).getPropertyValue(nama)); }
     get datar() { return this.media.matches; }
     terbuka(i) { return i === this.aktif || (this.pertamaTetap && i === 0 && !this.datar); }
     id(i) { return this.isi[i].id; }
@@ -322,12 +330,12 @@
     tata() {
       const n = this.panel.length;
       if (this.datar) {
-        const lebar = this.wadah.getBoundingClientRect().width;
-        const punggung = this.tombol[0].parentElement.getBoundingClientRect().width;
+        const lebar = this.panel[0].offsetWidth;
+        const celah = (this.wadah.offsetWidth - this.ukuran('--lidah') - lebar) / (n - 1);
         this.tinggi = this.panel[this.aktif].offsetHeight;
-        this.letak = this.lembar.map((_, i) => ({ x: i <= this.aktif ? i * punggung : lebar - (n - i) * punggung, y: 0 }));
+        this.letak = this.lembar.map((_, i) => ({ x: i < this.aktif ? (i + 1) * celah - lebar : i * celah, y: 0 }));
       } else {
-        let y = 0;
+        let y = this.induk ? this.ukuran('--lidah') : 0;     // ruang untuk tab folder pertama
         this.letak = this.lembar.map((e, i) => {
           const p = { x: 0, y };
           if (i < n) y += this.terbuka(i) ? e.offsetHeight : this.tombol[i].parentElement.offsetHeight;
@@ -384,6 +392,7 @@
 
     clearTimeout(pewaktu);
     pewaktu = 0;
+    gambarLatar.segarkan();
     if (!bergerak) return;
     pewaktu = setTimeout(() => { pewaktu = 0; tataSemua(); }, DURASI + 40);
 
@@ -398,6 +407,7 @@
       e.animate([{ transform: geser({ x: p.x + dx, y: p.y + dy }) }, { transform: geser(p) }], { duration: DURASI, easing: LENGKUNG });
     }));
 
+    if (semua.some((a, m) => a.aktif !== dulu[m])) gambarLatar.tebas();
     const pindahLuar = luar.aktif !== dulu[0] && luar.aktif >= 0;
     if (pindahLuar && luar.aktif === PROJECT) { if (dalamDiam) kipas(dalam, 110, 34); }
     else if (pindahLuar) munculkan(luar.isi[luar.aktif], luar.datar);
@@ -518,6 +528,68 @@
 
   // Siapkan screenshot sejak awal, supaya panelnya tidak tersendat saat pertama dibuka.
   document.querySelector('.layar img').decode().catch(() => {});
+
+  // ---------- Samurai di belakang semua map (mesinnya di latar.js) ----------
+  const gambarLatar = (() => {
+    const mesin = new Latar(buatTokoh());
+    let pekerja = null, sibuk = false, siap = false, tukar = null;
+    try {
+      if (typeof OffscreenCanvas === 'undefined') throw 0;
+      pekerja = new Worker('pekerja.js');
+      pekerja.onmessage = ({ data }) => { tukar = mesin.peta; Object.assign(mesin, data); sibuk = false; siap = true; perlu = Math.max(perlu, 1); };
+      pekerja.onerror = () => { pekerja = null; sibuk = false; mesin.ukuran(W, H); gambar(); segarkan(); };
+    } catch (e) { pekerja = null; }          // misalnya dibuka langsung dari file: gambar di sini saja
+    const gambar = () => {
+      if (!pekerja) { mesin.gambar(waktu); siap = true; return; }
+      if (sibuk) return;
+      sibuk = true;
+      const kirim = tukar; tukar = null;
+      pekerja.postMessage({ t: waktu, peta: kirim }, kirim ? [kirim.buffer] : []);
+    };
+    const tombol = document.getElementById('gerak');
+    const lembar = [luar.wadah, ...semua.flatMap((a) => a.lembar)].map((e) => {
+      const bungkus = document.createElement('div'), kanvas = document.createElement('canvas');
+      bungkus.className = 'latar'; bungkus.setAttribute('aria-hidden', 'true'); bungkus.append(kanvas); e.prepend(bungkus);
+      const a = semua.find((s) => s.panel.includes(e));
+      return { bungkus, kanvas, tinta: e.dataset.tinta || 'malam', a, sebelum: a && a.panel[a.panel.indexOf(e) - 1] };
+    });
+    let jalan = !tenang.matches, waktu = 2, lalu = 0, W = 0, H = 0, perlu = 3;
+    const segarkan = () => { perlu = 3; };
+    const cocokkan = () => {
+      // Bilah alamat di HP naik-turun saat digulir; itu tidak perlu menggambar ulang.
+      if (innerWidth === W && Math.abs(innerHeight - H) < 130) return;
+      W = innerWidth; H = innerHeight;
+      const u = [W, H + (W < 600 ? 130 : 0)];
+      if (pekerja) { pekerja.postMessage({ ukuran: u }); sibuk = false; } else mesin.ukuran(...u);
+      gambar();
+    };
+    const cetak = () => lembar.forEach(({ bungkus, kanvas, tinta, a, sebelum }) => {
+      const b = bungkus.getBoundingClientRect(), atas = Math.max(0, Math.min(b.top, b.bottom)), bawah = Math.min(b.bottom, mesin.h * mesin.titik);
+      if (b.width < 1 || bawah - atas < 1 || b.right < 1 || b.left > innerWidth) return;
+      const dari = sebelum && a.datar ? sebelum.getBoundingClientRect().right - b.left : 0;
+      if (dari >= b.width) return;
+      kanvas.style.transform = `translateY(${atas - b.top}px)`;
+      mesin.cetak(kanvas, b.left, atas, b.width, bawah - atas, Math.max(0, dari), tinta);
+    });
+    function putaran(kini) {
+      requestAnimationFrame(putaran);
+      const baru = jalan && kini - lalu >= 1000 / 24 - 3;
+      if (!baru && !pewaktu && !perlu) return;
+      if (baru) {
+        waktu += Math.min(0.1, (kini - lalu) / 1000); lalu = kini;
+        gambar();
+        if (pekerja && !pewaktu && !perlu) return;   // dicetak begitu gambarnya datang
+      }
+      if (siap) cetak();
+      if (perlu) perlu--;
+    }
+    addEventListener('resize', () => { cocokkan(); segarkan(); });
+    addEventListener('scroll', segarkan, { passive: true });
+    tombol.setAttribute('aria-pressed', jalan);
+    tombol.addEventListener('click', () => { jalan = !jalan; tombol.setAttribute('aria-pressed', jalan); });
+    cocokkan(); requestAnimationFrame(putaran);
+    return { tebas() { if (jalan) { if (pekerja) pekerja.postMessage({ tebas: waktu }); else mesin.tebas(waktu); } segarkan(); }, segarkan };
+  })();
 
   semua.forEach((a) => a.wadah.classList.add('siap'));
   const tujuan = location.hash.slice(1);
